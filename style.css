@@ -1,0 +1,144 @@
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f9f9;
+    color: #2f3e3e;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #2f3e3e;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: 300;
+}
+
+nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+nav a {
+    margin: 0 25px;
+    text-decoration: none;
+    color: #2f3e3e;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #6c8f8d;
+}
+
+section {
+    padding: 70px 10%;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #3f5c5a;
+}
+
+/* Doctor Section */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.profile-container img {
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.profile-text {
+    flex: 1;
+}
+
+/* Specialties */
+.highlight-box {
+    background-color: #eef3f3;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* Office Gallery */
+.gallery {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 48%;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact {
+    background-color: #eef3f3;
+    text-align: center;
+}
+
+.contact-box {
+    background-color: white;
+    display: inline-block;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+button {
+    padding: 14px 28px;
+    border: none;
+    background-color: #6c8f8d;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #557574;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #2f3e3e;
+    color: white;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .profile-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .gallery img{
+        width: 100%;
+    }
+}
